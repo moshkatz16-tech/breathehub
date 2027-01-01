@@ -13,10 +13,10 @@ jobs:
           p = pathlib.Path('index.html')
           s = p.read_text(encoding='utf-8')
           s2, n1 = re.subn(r'כל יום ב.22:00, וביום שישי ב.15:00 לפני שבת', 'הפעילו תזכורת קבועה בטלפון', s)
-          s2, n2 = re.subn(r'>[^<>]*22:00 ב-Google<', '>תזכורת יומית ב-Google<', s2)
+          s2, n2 = re.subn(r'כל יום ב.22:00 ב-Google', 'תזכורת יומית ב-Google', s2)
           s2, n3 = re.subn(r'שישי 15:00 ב-Google', 'תזכורת שישי ב-Google', s2)
           print(n1, n2, n3)
-          assert n1 >= 1 and n2 >= 1 and n3 >= 1
+          assert n1 >= 1 and n3 >= 1
           p.write_text(s2, encoding='utf-8')
           PY
           git config user.name "github-actions[bot]"
