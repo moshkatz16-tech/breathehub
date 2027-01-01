@@ -1,0 +1,17 @@
+{
+  "name": "BreatheHub — דקה בערב",
+  "short_name": "BreatheHub",
+  "start_url": "/#deka",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#0b1712",
+  "theme_color": "#0b1712",
+  "icons": [
+    {
+      "src": "/logo-breathehub.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
